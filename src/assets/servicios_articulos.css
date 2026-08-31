@@ -1,0 +1,114 @@
+
+.slider-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.slider {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 1rem;
+  scrollbar-width: none;
+  padding: 0 15px; /* Espacio interno para que los botones no queden tan pegados en los slider */
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.boton {
+  padding: 10px 20px;
+  border: transparent;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 20px auto;
+  display: block;
+}
+
+.Servicio {
+  max-width: 270px;
+  flex: 0 0 auto;
+  height: 400px;
+  margin: 10px 0;
+  border: transparent;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: transparent;
+}
+
+.Servicio:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.img__servicio {
+  display: block;
+  height: 150px;
+  width: 250px;
+  margin: 20px auto 0;
+  border-radius: 4px;
+}
+
+.descripcion__servicio {
+  margin: 0 20px;
+}
+
+.nav-button {
+  background-color: #48e;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 0 10px;
+  height: 400px;
+  width: 50px;
+  border-radius: 5px;
+  margin: 0 5px; /* Separación entre el botón y los elementos del slider */
+}
+
+.nav-button:hover {
+  background-color: #36c;
+}
+
+.titulo__contenedor__servicios, .titulo__servicio {
+  text-align: center;
+  margin: auto;
+  margin-top: 20px;
+}
+
+.contenedor__servicios{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin:0 auto;
+  padding: auto;
+}
+
+.enlace__servicio{
+    display: inline-block; /* permite centrar con text-align */
+    background-color: #f57c00;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 16px;
+    margin-top: 15px; /* distancia del párrafo */
+    margin-left: 90px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.enlace__servicio:hover{
+    color: #fff;
+    background-color: darkorange;
+}
+
+

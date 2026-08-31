@@ -1,0 +1,19 @@
+@import './base.css';
+
+
+body{
+  overflow-x: hidden;
+}
+
+@media (hover: hover) {
+  a:hover {
+    
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+}

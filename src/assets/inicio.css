@@ -1,0 +1,19 @@
+.contenedor__central{
+    height: 300px;
+    width: 100vw;
+    background: linear-gradient(to bottom, #fff, #fff, #81b3ff88, #fff);
+    text-align: center;
+    /*Organizar el color*/
+}
+
+.titulo__central{
+    margin-top: 0;
+    margin-bottom: 0px;
+    padding: 60px 0 30px 0;
+
+}
+
+.parrafo__central{
+    padding: 20px;
+    margin-top: 0;
+}
