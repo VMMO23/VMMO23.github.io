@@ -22,7 +22,7 @@
         <section class="video-texto">
         <div class="video-container">
             <video class="media" controls autoplay muted loop>
-            <source src="../../videos/DSC_0139.mp4" type="video/mp4" />
+            <source src="../../public/videos/DSC_0139.mp4" type="video/mp4" />
             Tu navegador no soporta la reproducción de video.
             </video>
         </div>
