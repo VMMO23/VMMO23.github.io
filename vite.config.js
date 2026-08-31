@@ -16,5 +16,5 @@ export default defineConfig({
     },
   },
 
-  base: '/VMMO23.github.io/',
+  base: '/',
 })
